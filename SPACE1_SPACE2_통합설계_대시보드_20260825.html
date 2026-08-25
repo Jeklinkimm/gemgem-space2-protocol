@@ -311,19 +311,19 @@ table{width:100%;border-collapse:collapse;margin:14px 0 24px;font-size:12px;line
 
 <div class="memo-modal" id="memoModal" role="dialog" aria-modal="true" aria-labelledby="memoTitle"><form class="memo-dialog" id="memoForm"><h3 id="memoTitle">검토 댓글 작성</h3>
 <div id="memoContext" class="note"></div><label for="memoInstitution">소속</label><select id="memoInstitution" required><option value="">선택</option>
-<option>잼잼-김정은</option>
-<option>세브란스</option>
-<option>충남대</option>
-<option>계명대</option>
-<option>국제성모</option>
-<option>유타대</option>
-<option>델러웨어대</option>
+<option value="세브란스">세브란스병원 재활의학과(소아재활) · 홍준택 교수</option>
+<option value="충남대">충남대학교병원 재활의학과(소아재활) · 최자영 교수</option>
+<option value="계명대">계명대학교 동산병원 정신건강의학과 · 이호준 교수</option>
+<option value="국제성모">가톨릭관동대학교 국제성모병원 정신건강의학과 · 정경운 교수</option>
+<option value="유타대">University of Utah, Occupational &amp; Recreational Therapies · 김용섭 교수</option>
+<option value="델러웨어대">University of Delaware, Health Behavior &amp; Nutrition Sciences · 이대형 교수</option>
+<option value="잼잼-김정은">잼잼테라퓨틱스 · 김정은</option>
 </select><label for="memoDisplayName">이름</label><input id="memoDisplayName" autocomplete="name" required placeholder="예: 홍길동 교수"><label for="memoText">댓글</label><textarea id="memoText" required></textarea><div class="comment-error" id="memoError"></div><p class="sync-note">로그인한 검토자의 댓글은 모든 참여기관 검토자에게 표시됩니다. 답글·수정·삭제 이력은 작성자 계정에 연결됩니다.</p><div class="dialog-actions"><button type="button" id="memoCancel">취소</button><button type="submit" class="primary">댓글 저장</button></div></form></div>
 <div class="memo-modal" id="authModal" role="dialog" aria-modal="true" aria-labelledby="authTitle"><form class="memo-dialog" id="authForm"><h3 id="authTitle">검토자 로그인</h3><p class="note">초대받은 이메일을 입력하면 일회용 로그인 링크를 보냅니다. GitHub 계정은 필요하지 않습니다.</p><label for="authEmail">이메일</label><input id="authEmail" type="email" autocomplete="email" required><div class="auth-message" id="authError" role="status" aria-live="polite"></div><div class="dialog-actions"><button type="button" id="authCancel">취소</button><button type="submit" class="primary" id="authSubmit">로그인 링크 받기</button></div></form></div>
 <script src="./supabase-config.js"></script>
 <script>
 const state={lang:'ko',editId:null,sectionId:null,quote:'',anchor:null,pendingAnchor:null,pendingQuote:''};
-const institutionOptions=['잼잼-김정은','세브란스','충남대','계명대','국제성모','유타대','델러웨어대'];
+const institutionOptions=['세브란스','충남대','계명대','국제성모','유타대','델러웨어대','잼잼-김정은'];
 const navKo=['1. 연구개요','2. 연구배경·목적','3. 연구설계','4. 연구대상자','5. 모집·동의·배정','6. 중재·대조군','7. 연구절차·일정','8. 평가변수','9. 표본수','10. 통계분석','11. 안전성·중도탈락','12. 자료관리','13. 다기관 표준화','14. 역할·책임','15. 윤리','16. 확정 전 항목'];
 const navEn=['1. Synopsis','2. Background & objectives','3. Study design','4. Participants','5. Recruitment & allocation','6. Interventions','7. Procedures & schedule','8. Outcomes','9. Sample size','10. Statistical analysis','11. Safety & withdrawal','12. Data management','13. Multisite standardization','14. Roles & responsibilities','15. Ethics','16. Items to finalize'];
 const main=document.querySelector('main');
