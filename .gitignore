@@ -1,0 +1,13 @@
+*
+!.gitignore
+!index.html
+!SPACE1_SPACE2_통합설계_대시보드_20260825.html
+!shared-comments.js
+!supabase-config.js
+!supabase-config.example.js
+!README.md
+!.github/
+!.github/workflows/
+!.github/workflows/pages.yml
+!supabase/
+!supabase/schema.sql

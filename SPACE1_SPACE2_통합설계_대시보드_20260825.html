@@ -1,0 +1,455 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GemGem400 SPACE 2 다기관 무작위배정 임상연구 계획서</title>
+<style>
+:root{--ink:#202622;--muted:#69716c;--line:#d9dedb;--soft:#f4f6f4;--accent:#24543d;--accent-soft:#e7efe9;--warn:#8a472a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font-family:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;line-height:1.72}.layout{display:grid;grid-template-columns:294px minmax(0,1fr)}
+aside{position:sticky;top:0;height:100vh;overflow:auto;padding:25px 18px;background:#f7f8f7;border-right:1px solid var(--line)}.side-head{padding:0 10px 19px;border-bottom:1px solid var(--line)}.side-head small{display:block;color:var(--muted);font-size:10px;letter-spacing:.08em;text-transform:uppercase}.side-head strong{display:block;margin-top:5px;font-size:14px;line-height:1.45}.toc{display:grid;gap:2px;padding:15px 0}.toc button{position:relative;border:0;border-radius:5px;background:transparent;color:#505953;text-align:left;padding:8px 10px 8px 27px;font:500 12.5px/1.45 inherit;cursor:pointer}.toc button:before{content:"";position:absolute;left:12px;top:14px;width:4px;height:4px;border-radius:50%;background:#adb5b0}.toc button:hover{background:#ebeeec}.toc button.active{background:var(--accent-soft);color:var(--accent);font-weight:750}.toc button.active:before{background:var(--accent);box-shadow:0 0 0 3px #ceddd3}.side-note{margin:12px 7px;padding:10px;border:1px solid var(--line);background:#fff;color:var(--muted);font-size:10.5px}
+main{width:min(920px,calc(100% - 64px));margin:0 auto;padding:52px 0 120px}.doc-head{padding-bottom:27px;border-bottom:2px solid #303833}.doc-head h1{margin:0 0 16px;font-size:29px;line-height:1.35;letter-spacing:-.025em}.meta{display:grid;grid-template-columns:135px 1fr;border-top:1px solid var(--line);font-size:12px}.meta div{padding:8px 10px;border-bottom:1px solid var(--line)}.meta .k{background:var(--soft);font-weight:700}
+section{padding-top:55px;scroll-margin-top:18px}section+section{margin-top:47px;border-top:1px solid var(--line)}h2{margin:0 0 21px;font-size:21px;letter-spacing:-.02em}h3{margin:34px 0 12px;font-size:15.5px}p,li{font-size:13.5px}p{margin:0 0 13px}ul,ol{padding-left:22px}li{margin:4px 0}.note{padding:13px 15px;background:var(--soft);border-left:3px solid var(--accent);font-size:12.5px}.pending{color:var(--warn);font-weight:750}
+table{width:100%;border-collapse:collapse;margin:14px 0 24px;font-size:12px;line-height:1.55}th,td{border:1px solid var(--line);padding:9px 10px;vertical-align:top;text-align:left}th{background:#f0f3f1}.num{text-align:right}.center{text-align:center}.schema{display:grid;grid-template-columns:1fr 30px 1fr 30px 1fr 30px 1fr;align-items:stretch;margin:18px 0}.box{display:grid;place-items:center;min-height:70px;padding:9px;border:1px solid #9ca8a1;text-align:center;font-size:11.5px;font-weight:650}.arrow{display:grid;place-items:center;color:var(--accent);font-size:18px}.arms{display:grid;grid-template-columns:1fr 1fr;gap:12px}.arm{padding:13px;border:1px solid var(--line);border-top:3px solid var(--accent)}.arm.control{border-top-color:#7f8983}.arm strong{display:block;font-size:13px}.arm p{font-size:12px;margin:5px 0 0}
+.scroll-table{overflow-x:auto}.timeline{min-width:800px}.timeline th:not(:first-child),.timeline td:not(:first-child){text-align:center}.timeline th:first-child{width:205px}.mark{display:inline-grid;place-items:center;width:23px;height:23px;border-radius:50%;background:var(--accent);color:#fff;font-size:9px;font-weight:800}.bar{display:block;height:7px;border-radius:8px;background:#cadecf}.bar.gray{background:#dcdedc}.dash{display:block;border-top:2px dashed #a5ada8}.refs{font-size:11.5px}.refs a{color:#285c79}.status td:last-child{width:115px}.footer{margin-top:64px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:10.5px}
+@media(max-width:820px){.layout{display:block}aside{position:sticky;z-index:4;height:auto;padding:9px;overflow-x:auto;border-right:0;border-bottom:1px solid var(--line)}.side-head,.side-note{display:none}.toc{display:flex;padding:0}.toc button{white-space:nowrap;padding:8px 10px}.toc button:before{display:none}main{width:calc(100% - 28px);padding-top:28px}.doc-head h1{font-size:23px}.meta{grid-template-columns:100px 1fr}section{scroll-margin-top:68px}.schema{grid-template-columns:1fr}.arrow{height:25px;transform:rotate(90deg)}.arms{grid-template-columns:1fr}}
+@media print{aside{display:none}.layout{display:block}main{width:100%;padding:0}}
+.top-tools{position:fixed;z-index:20;right:20px;top:14px;display:flex;gap:7px;align-items:center;padding:5px;background:#fff;border:1px solid var(--line);border-radius:7px;box-shadow:0 3px 14px rgba(28,38,32,.09)}.lang-btn,.export-btn{border:0;background:transparent;color:var(--muted);font:700 11px/1 inherit;padding:7px 9px;border-radius:4px;cursor:pointer}.lang-btn.active{background:var(--accent);color:#fff}.export-btn{border-left:1px solid var(--line);border-radius:0}.role-tag{display:inline-flex;align-items:center;margin:2px 3px 2px 0;padding:2px 7px;border:1px solid #d2a948;background:#fff8dd;color:#684f11;border-radius:3px;font-size:10.5px;font-weight:700}.arm-divider{margin:24px 0 12px;border-top:1px solid var(--line);padding-top:18px}.site-dx{font-size:11px;color:var(--muted)}
+.memo-zone{margin-top:22px;padding-top:13px;border-top:1px dashed #c8ceca}.memo-add{border:1px solid #9da8a1;background:#fff;color:#314038;border-radius:4px;padding:6px 10px;font:700 11px/1 inherit;cursor:pointer}.memo-list{display:grid;gap:8px;margin-top:10px}.memo-card{border-left:3px solid var(--accent);background:#f7f9f7;padding:10px 12px;font-size:11.5px}.memo-card header{display:flex;gap:7px;align-items:center;margin:0 0 5px}.memo-card header strong{color:var(--accent)}.memo-time{color:var(--muted);font-size:10px}.memo-card p{margin:4px 0;white-space:pre-wrap}.memo-actions{display:flex;gap:5px;margin-top:7px}.memo-actions button{border:0;background:transparent;padding:0;color:#536a5d;font:700 10px/1 inherit;cursor:pointer}.memo-modal{position:fixed;z-index:40;inset:0;display:none;place-items:center;background:rgba(25,31,27,.42);padding:18px}.memo-modal.open{display:grid}.memo-dialog{width:min(520px,100%);background:#fff;border-radius:7px;padding:22px;box-shadow:0 20px 55px rgba(0,0,0,.2)}.memo-dialog h3{margin:0 0 14px}.memo-dialog label{display:block;margin:10px 0 4px;color:var(--muted);font-size:10.5px;font-weight:700}.memo-dialog select,.memo-dialog input,.memo-dialog textarea{width:100%;border:1px solid #bcc5bf;border-radius:4px;padding:9px;font:12px/1.5 inherit}.memo-dialog textarea{min-height:120px;resize:vertical}.dialog-actions{display:flex;justify-content:flex-end;gap:7px;margin-top:14px}.dialog-actions button{border:1px solid var(--line);background:#fff;border-radius:4px;padding:7px 12px;font:700 11px/1 inherit;cursor:pointer}.dialog-actions .primary{background:var(--accent);color:#fff;border-color:var(--accent)}.sync-note{margin:10px 0 0;color:var(--muted);font-size:10px}.rnr-table td:nth-child(2){font-weight:700}.milestone{background:#edf4ef;font-weight:700}.source-list{font-size:11px}
+@media(max-width:820px){.top-tools{right:8px;top:55px}.export-btn{display:none}.memo-dialog{padding:17px}}
+.comments-pane{position:fixed;z-index:8;right:14px;top:72px;bottom:18px;width:286px;overflow:auto;padding:13px;background:#f7f8f7;border:1px solid var(--line);border-radius:6px}.comments-head{display:flex;align-items:center;justify-content:space-between;padding:1px 2px 10px;border-bottom:1px solid var(--line)}.comments-head strong{font-size:12px}.comments-head span{color:var(--muted);font-size:10px}.comments-empty{padding:20px 4px;color:var(--muted);font-size:11px;line-height:1.6}.comments-list{display:grid;gap:9px;margin-top:11px}.word-comment{padding:10px 11px;background:#fff;border:1px solid var(--line);border-left:3px solid #c58c22;border-radius:3px;cursor:pointer}.word-comment.active{border-color:#9c721d;background:#fffaf0}.word-comment blockquote{margin:5px 0 7px;padding-left:8px;border-left:2px solid #e0c57f;color:#665d47;font-size:10px}.comment-highlight{background:#ffe8a3;border-bottom:2px solid #c08b1c;cursor:pointer}.comment-highlight.active{background:#ffd86b}.selection-comment{position:fixed;z-index:35;display:none;border:1px solid #81631f;background:#fff8de;color:#493607;border-radius:4px;padding:7px 10px;font:700 11px/1 inherit;box-shadow:0 5px 18px rgba(30,25,12,.2);cursor:pointer}.selection-comment.show{display:block}.review-hint{position:fixed;z-index:7;right:14px;top:52px;width:286px;color:var(--muted);font-size:9.5px;text-align:right}.memo-zone{display:none}
+@media(min-width:1181px){main{width:min(780px,calc(100% - 350px));margin-left:clamp(36px,5vw,82px);margin-right:320px}}
+@media(max-width:1180px){.comments-pane,.review-hint{display:none}main{width:min(920px,calc(100% - 64px));margin-left:auto;margin-right:auto}.selection-comment{max-width:calc(100vw - 24px)}}
+.side-lang{position:sticky;bottom:0;display:flex;gap:5px;margin-top:12px;padding:12px 7px;background:#f7f8f7;border-top:1px solid var(--line)}.side-lang .lang-btn{flex:1;border:1px solid #bcc5bf;background:#fff}.side-lang .lang-btn.active{background:var(--accent);border-color:var(--accent);color:#fff}main{width:min(920px,calc(100% - 64px));margin-left:auto;margin-right:auto}.comments-pane,.review-hint,.selection-comment,.top-tools{display:none!important}h2,h3{position:relative;padding-right:94px}.heading-comment-btn{position:absolute;right:0;top:0;border:1px solid #aab4ae;background:#fff;color:#536059;border-radius:4px;padding:5px 8px;font:700 10px/1 inherit;cursor:pointer}.heading-comment-btn:hover{border-color:var(--accent);color:var(--accent);background:var(--accent-soft)}.heading-comments{display:grid;gap:7px;margin:-3px 0 14px;padding:0 0 0 14px;border-left:2px solid #d3b25e}.heading-comments:empty{display:none}.heading-comments .word-comment{cursor:default;padding:9px 11px}.heading-comments .word-comment header{display:flex;gap:8px;align-items:center}.heading-comments .word-comment p{margin:4px 0;font-size:11.5px}.heading-comments .word-comment blockquote{display:none}.pending-items{display:grid;gap:0}.pending-item{padding:0 0 18px;border-bottom:1px solid var(--line)}.pending-item:last-child{border-bottom:0}.pending-item h3{margin:24px 0 7px;font-size:14px}.pending-state{margin:0;color:var(--warn);font-size:11.5px;font-weight:700}
+.side-lang{position:static;bottom:auto;margin:12px 7px 0;padding:12px 0 4px}
+.review-login{margin:12px 7px 0;padding:11px;border:1px solid var(--line);background:#fff;font-size:10.5px}.review-login strong{display:block;margin-bottom:5px}.review-login button{width:100%;margin-top:7px;border:1px solid #9da8a1;background:#fff;color:#314038;border-radius:4px;padding:7px;font:700 10.5px/1 inherit;cursor:pointer}.review-login .primary{background:var(--accent);border-color:var(--accent);color:#fff}.review-login-status{color:var(--muted);line-height:1.5}.reply-card{margin-left:20px;border-left-color:#91a69a}.comment-error{margin:8px 0;color:#8a472a;font-size:10.5px}.comment-loading{padding:8px 0;color:var(--muted);font-size:10.5px}
+@media(max-width:820px){.side-lang{position:static;min-width:112px;margin:0;border-top:0}.toc{align-items:center}h2,h3{padding-right:83px}.heading-comment-btn{font-size:9px}.heading-comments{padding-left:8px}}
+</style>
+</head>
+<body>
+<div class="layout">
+<aside><div class="side-head"><small>Protocol draft</small><strong>GemGem400 SPACE 2<br>다기관 RCT</strong></div>
+<nav class="toc">
+<button class="active" data-target="summary">1. 연구개요</button><button data-target="background">2. 연구배경·목적</button><button data-target="design">3. 연구설계</button><button data-target="participants">4. 연구대상자</button><button data-target="allocation">5. 모집·동의·배정</button><button data-target="intervention">6. 중재·대조군</button><button data-target="schedule">7. 연구절차·일정</button><button data-target="outcomes">8. 평가변수</button><button data-target="sample">9. 표본수</button><button data-target="statistics">10. 통계분석</button><button data-target="safety">11. 안전성·중도탈락</button><button data-target="data">12. 자료관리</button><button data-target="standardization">13. 다기관 표준화</button><button data-target="governance">14. 역할·책임</button><button data-target="ethics">15. 윤리</button><button data-target="pending">16. 확정 전 항목</button>
+</nav><div class="review-login" id="reviewLogin"><strong>공동 검토 댓글</strong><div class="review-login-status" id="reviewLoginStatus">연결 확인 중…</div><button class="primary" id="reviewLoginButton" type="button">이메일로 로그인</button><button id="reviewLogoutButton" type="button" hidden>로그아웃</button></div><div class="side-lang" aria-label="Language"><button class="lang-btn active" data-lang="ko">KO</button><button class="lang-btn" data-lang="en">EN</button></div><div class="side-note">교수·연구기관 검토용 초안<br>2026-08-25</div>
+</aside>
+<main>
+<header class="doc-head"><h1>신경발달장애 아동의 손 기민성 향상을 위한 GemGem400의 유효성 및 안전성 평가: 평가자 눈가림 다기관 무작위배정 능동대조 임상연구</h1><div class="meta"><div class="k">연구단계</div>
+<div>SPACE 2 확증적 유효성 연구</div>
+<div class="k">연구설계</div>
+<div>다기관, 평행군, 1:1 무작위배정, 저운동부하 능동 디지털 대조, 평가자·통계분석자 눈가림</div>
+<div class="k">대상자별 기간</div>
+<div>약 24주: 12주 중재 및 12주 추적관찰</div>
+<div class="k">문서상태</div>
+<div>교수·기관 검토용 초안 v0.2 · 2026-08-25</div>
+</div>
+</header>
+
+<section id="summary"><h2>1. 연구개요</h2>
+<table><tbody>
+<tr><th>연구목적</th><td>GemGem400 12주 가정중재가 저운동부하 능동 디지털 대조군에 비해 손 기민성을 개선하는지 평가한다.</td></tr>
+<tr><th>대상자</th><td>만 4–7세의 CP, ASD 등 신경발달장애 아동 중 객관적인 소근육·손 기민성 저하가 확인된 아동</td></tr>
+<tr><th>주요 선정기준</th><td>Manual Dexterity ≤16백분위 또는 BBT 연령규준 ≤−1 SD 중 하나 충족</td></tr>
+<tr><th>예정 등록</th><td>총 280–300명 이상; 국내 기관 220–240명 이상 및 미국 2개 기관 각 30명. 최종값은 효과크기 기반 검정력 분석 후 확정</td></tr>
+<tr><th>시험군</th><td>GemGem400 + 기존치료(TAU), 12주, 주 5일, 일일 유효 손동작 목표 400회</td></tr>
+<tr><th>대조군</th><td>동일 기기·외형·서사·시간·보상을 유지하되 정밀 손동작을 제거한 저운동부하 능동 디지털 대조 + TAU</td></tr>
+<tr><th>일차 평가변수</th><td>기저 대비 12주 Box and Block Test(BBT) 변화량의 군간 차이</td></tr>
+<tr><th>평가시점</th><td>T0 기저, T1 중재 종료(12–13주), T2 추적(23–24주)</td></tr>
+<tr><th>주분석</th><td>ITT; baseline BBT, 기관, 진단 및 연령을 보정한 ANCOVA 또는 MMRM. 무작위배정 층화는 기관과 기저 손기능 수준에 적용</td></tr>
+
+</tbody></table></section>
+
+
+<section id="background"><h2>2. 연구배경 및 목적</h2>
+<p>CP, ASD 등 신경발달장애 아동은 진단과 병태생리가 서로 다르지만 손 조작의 속도·정확성·협응 저하로 놀이, 자기관리, 학습 관련 과제 및 일상생활 참여에 제한을 경험할 수 있다. 반복적 과제특이적 운동학습은 충분한 수행량과 즉각적 피드백을 필요로 하나 치료인력, 지역, 비용 및 가정환경에 따라 필요한 용량을 확보하기 어렵다.</p>
+<p>GemGem400은 태블릿 기반 게임을 통해 반복적 능동 손동작을 가정에서 수행하도록 설계된 디지털 중재다. SPACE 1의 세브란스 및 유타대 단일군 파일럿에서는 중재·평가 수행 가능성, 높은 참여도 및 BBT의 개선 방향이 관찰되었다. 그러나 대조군이 없고 대상군·기간·평가방법이 이질적인 소표본이므로 인과적 유효성은 확립되지 않았다.</p>
+<h3>2.1 일차 목적</h3>
+<p>12주 GemGem400이 저운동부하 능동 디지털 대조군보다 BBT 손 기민성을 개선하는지 검증한다.</p>
+<h3>2.2 이차 목적</h3>
+<ul><li>소근육 수행, 손 근력, 기능적 손사용 및 일상활동의 군간 차이를 평가한다.</li><li>중재 순응도, 보호자 부담, 사용성 및 안전성을 평가한다.</li><li>중재 종료 후 12주 효과 유지 여부를 탐색한다.</li></ul><h3>2.3 탐색 목적</h3>
+<p>진단, 기저 손기능, 연령 및 실제 중재용량에 따른 반응 이질성과 용량–반응 관계를 탐색한다. EEG는 별도 가설·표본·표준화·예산이 승인될 때만 선택적 탐색 하위연구로 수행한다.</p>
+</section>
+
+
+<section id="design"><h2>3. 연구설계</h2>
+<p>본 연구는 대한민국과 미국의 참여기관에서 시행하는 전향적, 국제 다기관, 평행군, 1:1 무작위배정, 능동대조 임상연구다. 임상평가자와 주분석 통계담당자는 군 배정에 눈가림한다.</p>
+<div class="schema"><div class="box">스크리닝<br>동의·Assent</div>
+<div class="arrow">→</div>
+<div class="box">T0 기저평가<br>적격성 확정</div>
+<div class="arrow">→</div>
+<div class="box">기관·기저 손기능<br>층화 1:1 배정</div>
+<div class="arrow">→</div>
+<div class="box">12주 중재<br>12주 추적</div>
+</div>
+<h3>3.1 참여기관별 잠정 등록목표</h3>
+<table><thead><tr><th>기관</th><th class="num">등록목표</th><th>상태</th></tr>
+</thead><tbody><tr><td>신촌 세브란스병원</td><td class="num">90명</td><td>협의 기준</td></tr>
+<tr><td>충남대학교병원</td><td class="num">40명 이상</td><td>협의 기준</td></tr>
+<tr><td>계명대학교 동산병원</td><td class="num">60명 이상</td><td>협의 기준</td></tr>
+<tr><td>국제성모병원</td><td class="num">30–50명</td><td><span class="pending">논의중</span></td></tr>
+<tr><td>University of Utah</td><td class="num">30명</td><td>참여</td></tr>
+<tr><td>University of Delaware</td><td class="num">30명</td><td>참여</td></tr>
+<tr><th>합계</th><th class="num">280–300명 이상</th><th>검정력 분석 후 확정</th></tr>
+</tbody></table><h3>3.2 진단군별 모집계획</h3>
+<p class="site-dx">진단군은 기관 등록목표를 구성하는 잠정치이며, 적격성은 진단명이 아니라 사전 정의된 손기능 저하 기준으로 최종 확인한다.</p>
+<table><thead><tr><th>기관</th><th class="num">CP</th><th class="num">ASD</th><th>비고</th></tr>
+</thead><tbody><tr><td>신촌 세브란스병원</td><td class="num">50명</td><td class="num">40명</td><td>재활의학과–소아정신과 연계</td></tr>
+<tr><td>충남대학교병원</td><td class="num">30명</td><td class="num">10명 이상</td><td>재활의학과 중심</td></tr>
+<tr><td>계명대학교 동산병원</td><td class="num">10명 이상</td><td class="num">50명</td><td>정신건강의학과 중심</td></tr>
+<tr><td>국제성모병원</td><td class="num">추후 확정</td><td class="num">추후 확정</td><td><span class="pending">논의중</span></td></tr>
+<tr><td>University of Utah</td><td class="num">추후 확정</td><td class="num">추후 확정</td><td>IDD 총 30명</td></tr>
+<tr><td>University of Delaware</td><td class="num">추후 확정</td><td class="num">추후 확정</td><td>IDD 총 30명</td></tr>
+</tbody></table><h3 class="arm-divider">3.3 무작위배정 후 연구군</h3>
+<div class="arms"><div class="arm"><strong>시험군</strong><p>GemGem400 + TAU<br>주 5일, 12주, 일일 유효 손동작 목표 400회</p>
+</div>
+<div class="arm control"><strong>능동대조군</strong><p>저운동부하 디지털 대조 + TAU<br>처방일수·목표시간·지원빈도 일치</p>
+</div>
+</div>
+</section>
+
+
+<section id="participants"><h2>4. 연구대상자</h2>
+<h3>4.1 선정기준</h3>
+<ol><li>등록일 기준 만 4–7세</li><li>의무기록 또는 적격한 임상의의 평가로 CP, ASD 등 신경발달장애가 확인됨</li><li>Manual Dexterity 연령규준 16백분위 이하 또는 BBT 연령규준 −1 SD 이하 중 하나 충족</li><li>보호자 보조 아래 게임 시범과 단순 지시를 이해하고 능동 손동작을 안전하게 수행 가능</li><li>연구기간 중 가정에서 주 5일 중재 수행환경 확보</li><li>부모·법정대리인 서면동의 및 발달수준에 적합한 아동 Assent</li></ol><h3>4.2 제외기준</h3>
+<ol><li>조절되지 않는 발작 또는 손운동을 제한하는 불안정한 의학적 상태</li><li>평가·중재를 방해하는 중증 시각·청각장애</li><li>보호자 보조에도 안전한 표준평가·중재가 불가능한 중증 행동문제</li><li>사전 정의 기간 내 상지 기능에 영향을 주는 수술, 보툴리눔독소 또는 집중 상지치료</li><li>연구기간 중 집중 상지치료를 새로 시작할 예정</li><li>연구자가 안전성·자료 타당성 측면에서 부적절하다고 판단</li></ol><h3>4.3 진단의 처리</h3>
+<p>진단은 단독 진입근거가 아니며 객관적 손기능 저하를 공통 확인한다. 주분석은 전체 IDD 모집단을 대상으로 하고, 진단군은 표본 파편화를 피하기 위해 기본 무작위배정 층화변수에서는 제외하며 사전지정 탐색적 하위군으로 분석한다.</p>
+</section>
+
+
+<section id="allocation"><h2>5. 모집, 동의 및 무작위배정</h2>
+<p><span class="role-tag">각 기관 PI·연구코디네이터</span><span class="role-tag">중앙 배정: 독립 통계책임자</span></p>
+
+<h3>5.1 모집·사전선별</h3>
+<p>외래진료, 임상센터·지역기관 의뢰, IRB 승인 모집문서 및 보호자 문의로 잠재 대상자를 확인한다. 의무기록 사전선별은 승인 범위에서 최소정보만 확인한다.</p>
+<h3>5.2 동의·Assent</h3>
+<p>훈련된 연구자가 독립된 공간에서 목적, 절차, 무작위배정, 위험·이익, 개인정보보호 및 철회권을 설명한다. 보호자에게 충분한 질문·숙고시간을 제공한다. 아동에게는 발달수준에 맞는 쉬운 문장·그림자료를 사용하며 거부 의사를 표시하면 절차를 강행하지 않는다.</p>
+<h3>5.3 배정은폐</h3>
+<p>T0 평가와 적격성 확인 후 독립 통계책임자가 생성한 배정표를 이용하여 중앙 전자시스템에서 1:1 배정한다. 기관과 기저 손기능 수준을 층화한 가변 블록을 사용하고 블록 크기는 공개하지 않는다. 진단군(CP/ASD)은 사전지정 하위군으로 분석하되 표본 파편화를 피하기 위해 기본 층화에는 포함하지 않는다. 앱 배포·순응도 담당 비눈가림 조정자만 배정정보에 접근한다.</p>
+<h3>5.4 눈가림</h3>
+<p>BBT 등 수행검사 평가자와 주분석 통계담당자는 눈가림한다. 보호자에게 평가 방문에서 앱 화면·과제·배정 가능성을 언급하지 않도록 안내한다. 우발적 눈가림 해제는 사유·시점을 기록한다.</p>
+</section>
+
+
+<section id="intervention"><h2>6. 중재 및 대조군</h2>
+<p><span class="role-tag">제품·기기·로그: 잼잼테라퓨틱스</span><span class="role-tag">임상 처방·안전: 각 기관 PI</span></p>
+
+<h3>6.1 GemGem400</h3>
+<p>시험군은 TAU를 유지하면서 가정에서 12주간 주 5일 GemGem400을 사용한다. 일일 처방은 사전 정의된 유효 손동작 400회를 목표로 한다. 유효 반복은 지정된 시작자세, 목표 손동작, 성공 판정 및 복귀조건을 충족한 수행으로 정의한다.</p>
+<ul><li>중재: 정밀 집기, 손가락·손목 조절, 목표물 이동, 손모양 전환 등 매뉴얼화된 과제</li><li>난이도: 기저수행과 회기 성공률에 따른 사전 고정 규칙</li><li>보호자: 기기설치·안전·언어적 격려; 아동의 손을 직접 움직여 대신 수행하지 않음</li><li>자동로그: 앱·OS 버전, 시작·종료, active time, 동작유형, 유효·무효 반복, 난이도, 오류·중단</li></ul><h3>6.2 저운동부하 능동 디지털 대조</h3>
+<p>대조군은 동일 기기, 외형, 캐릭터, 서사, 음악, 온보딩, 목표시간, 알림, 보상빈도, 기술지원 및 연구진 접촉을 제공받는다. 치료적 정밀 손동작을 제거하고 큰 표적의 낮은 빈도 단일 탭 또는 수동적 이야기 선택을 사용한다. 보상은 정밀운동 속도·정확성·반복수와 연동하지 않는다.</p>
+<p class="note">완전 비활성 placebo가 아니라 화면노출, 기대, 관심, 보상 및 연구참여 효과를 통제하기 위한 능동대조군이다. 정밀 drag, pinch, 회전, 양손협응 및 BBT 유사 고빈도 반복은 사전 정의된 상한 미만으로 제한한다.</p>
+<h3>6.3 병행치료</h3>
+<p>SPACE 1 세브란스 IRB와 동일하게, 양 군은 총 24주 연구기간 동안 등록 전에 받고 있던 물리치료, 작업치료, 언어치료 등 표준치료의 종류·횟수·빈도 및 제공방식을 변경하지 않고 유지한다. 모든 병행치료는 T0, T1 및 T2에서 기록한다. 의학적으로 불가피한 변경은 금지하지 않되 변경일·사유·치료내용을 기록하여 분석에 반영하며, 연구기간 중 신규 집중 상지치료는 원칙적으로 시작하지 않는다.</p>
+<h3>6.4 순응도·fidelity</h3>
+<p>계획 회기의 80% 이상 완료를 기준 후보로 한다. 자동로그, 보호자 확인 및 필요 시 표본영상으로 확인하고 양 군의 active time, 지원접촉, 보호자 도움량 및 치료성 손동작 노출을 보고한다.</p>
+<p class="refs"><strong>능동대조 설계 근거:</strong> <a href="https://doi.org/10.1016/S2589-7500(20)30017-0" target="_blank">STARS-ADHD/AKL-T01</a>; <a href="https://www.accessdata.fda.gov/cdrh_docs/reviews/DEN200026.pdf" target="_blank">FDA De Novo review</a>; <a href="https://doi.org/10.1186/s11689-019-9264-2" target="_blank">Cogmed FXS RCT</a>; <a href="https://database.ich.org/sites/default/files/E10_Guideline.pdf" target="_blank">ICH E10</a>.</p>
+</section>
+
+
+<section id="schedule"><h2>7. 연구절차 및 일정</h2>
+<h3>7.1 전체 연구 일정</h3>
+<table><thead><tr><th>마일스톤</th><th>목표일</th><th>적용 원칙</th></tr>
+</thead><tbody><tr class="milestone"><td>각 기관 IRB 제출</td><td>2026-08-31 이전</td><td>공통 master protocol 및 기관별 부속문서 동시 준비</td></tr>
+<tr><td>IRB 질의 대응·계약·사이트 개시 준비</td><td>2026-09-01–10-31</td><td>IRB 승인, 계약, SIV, 평가자 인증 및 시스템 검증 완료 전 등록 금지</td></tr>
+<tr class="milestone"><td>첫 대상자 등록 개시</td><td>2026-11-01</td><td>해당 기관 IRB 승인 및 site activation 완료 기관부터 rolling enrollment</td></tr>
+<tr><td>모집·T0 rolling 진행</td><td>2026-11-01–2027-01-31</td><td>기관별 등록목표와 월별 중앙 대시보드에 따라 관리</td></tr>
+<tr class="milestone"><td>최종 대상자 등록·T0 마감</td><td>2027-01-31</td><td>이 날짜까지 T0와 무작위배정을 완료해야 7월 내 T2 완료 가능</td></tr>
+<tr><td>최종 등록자 T1 완료</td><td>2027-05-02까지</td><td>마지막 중재 후 1주 이내 평가</td></tr>
+<tr class="milestone"><td>최종 등록자 T2 및 전체 평가 종료</td><td>2027-07-18 / 보완 07-31까지</td><td>미방문·자료누락 보완을 포함하여 7월 말 임상자료 수집 종료</td></tr>
+<tr><td>전 기관 자료 취합·정제·DB lock</td><td>2027-08-01–08-31</td><td>Query 종결, 편차·AE·로그 검증 및 기관 PI 확인</td></tr>
+<tr><td>통계분석·결과보고서 작성</td><td>2027-09-01–09-30</td><td>SAP 기반 분석, 표·그림 생성, 결과·논의 초안 작성</td></tr>
+<tr class="milestone"><td>공동연구진 검토·최종 제출</td><td>2027-10-01–10-31</td><td>기관 검토와 수정, 서명 및 최종 결과보고서 제출</td></tr>
+</tbody></table><h3>7.2 대상자별 평가·중재 일정</h3>
+<p>SPACE 1 세브란스 IRB와 동일하게, 동의·스크리닝 완료 후 2주 이내 T0를 시행하고, 12주 중재의 마지막 훈련일로부터 1주 이내 T1을 시행하며, 마지막 훈련일을 기준으로 23–24주 시점에 T2를 시행한다.</p><p class="site-dx">아래 표는 최초 등록자와 2027-01-31에 T0를 완료한 최종 등록자의 경계 일정이다. 개별 대상자는 자신의 T0일과 마지막 훈련일을 기준으로 동일한 방문창을 적용한다.</p>
+<div class="scroll-table"><table class="timeline"><thead><tr><th>절차</th><th>선별<br>−2~0주</th><th>T0<br>0주</th><th>중재<br>1–11주</th><th>T1<br>12–13주</th><th>추적<br>14–22주</th><th>T2<br>23–24주</th></tr>
+<tr><th>최초 등록자 기준 날짜</th><th>2026-10-19<br>–10-31</th><th>2026-11-01</th><th>2026-11-02<br>–2027-01-17</th><th>2027-01-18<br>–01-31</th><th>2027-02-01<br>–04-04</th><th>2027-04-05<br>–04-18</th></tr>
+<tr class="milestone"><th>최종 등록자 기준 날짜</th><th>2027-01-18<br>–01-30</th><th>2027-01-31</th><th>2027-02-01<br>–04-18</th><th>2027-04-19<br>–05-02</th><th>2027-05-03<br>–07-04</th><th>2027-07-05<br>–07-18</th></tr>
+</thead><tbody>
+<tr><td>사전선별·동의·Assent</td><td><span class="mark">●</span></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>적격성·기초정보·병행치료</td><td><span class="mark">●</span></td><td><span class="mark">●</span></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>BBT 및 임상평가</td><td></td><td><span class="mark">T0</span></td><td></td><td><span class="mark">T1</span></td><td></td><td><span class="mark">T2</span></td></tr>
+<tr><td>무작위배정·기기교육</td><td></td><td><span class="mark">●</span></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>GemGem400 + TAU</td><td></td><td></td><td colspan="2"><span class="bar"></span></td><td></td><td></td></tr>
+<tr><td>능동 디지털 대조 + TAU</td><td></td><td></td><td colspan="2"><span class="bar gray"></span></td><td></td><td></td></tr>
+<tr><td>앱 사용·순응도 모니터링</td><td></td><td></td><td colspan="2"><span class="bar"></span></td><td></td><td></td></tr>
+<tr><td>병행치료·AE·편차 확인</td><td></td><td><span class="mark">●</span></td><td colspan="4"><span class="dash"></span></td></tr>
+<tr><td>만족도·보호자 부담</td><td></td><td></td><td></td><td><span class="mark">●</span></td><td></td><td><span class="mark">●</span></td></tr>
+
+</tbody></table></div>
+<h3>7.3 방문별 절차</h3>
+<table><tbody><tr><th>선별·T0</th><td>동의·Assent, 적격성, 병력·병행치료, BBT·Manual Dexterity·이차평가, 무작위배정, 기기교육</td></tr>
+<tr><th>1–12주</th><td>가정중재, 자동로그, 기술지원, 주기적 순응도·AE·병행치료 확인</td></tr>
+<tr><th>T1</th><td>눈가림 임상평가, 만족도·보호자 부담, AE·편차·병행치료 확인</td></tr>
+<tr><th>14–22주</th><td>연구중재 중단, TAU 유지, AE·병행치료 변경 확인</td></tr>
+<tr><th>T2</th><td>유지효과, 최종 안전성·병행치료, 연구종료 안내</td></tr>
+</tbody></table><h3>7.4 연구참여 보상 및 방문 소요시간</h3>
+<p>국내 참여기관은 SPACE 1 세브란스 IRB와 동일하게 연구 참여에 대해 대상자당 총 5만원 상당의 사례금을 지급한다. 미국 참여기관은 동일한 부담 보상 원칙을 적용하되 현지 IRB와 기관 정책에 따라 미화 상당액과 지급방식을 확정한다. 지급시점과 중도철회 시 지급기준은 기관별 설명문·동의서에 명시한다.</p>
+<p class="note">SPACE 1 세브란스 IRB에는 방문별 예상 소요시간이 정량적으로 기재되어 있지 않다. T0·T1·T2 방문시간은 확정된 최소 평가세트로 모의평가를 시행한 뒤 평균 및 최대 예상시간을 산출하여 IRB 설명문·동의서에 기재한다.</p></section>
+
+
+<section id="outcomes"><h2>8. 평가변수</h2>
+<h3>8.1 일차 평가변수</h3>
+<p>기저 대비 T1 BBT 변화량의 군간 차이다. 양손을 각각 60초간 평가한다. CP에서는 more-/less-affected 및 dominant/non-dominant hand를 별도 저장한다. <span class="pending">주분석 손 또는 양손 합성규칙은 SAP 전 확정한다.</span></p>
+<h3>8.2 이차·운영·안전성 평가</h3>
+<table><thead><tr><th>영역</th><th>지표 후보</th><th>시점</th></tr>
+</thead><tbody><tr><td>Manual dexterity</td><td>최종 선정 BOT/MABC 계열 Manual Dexterity</td><td>T0,T1,T2</td></tr>
+<tr><td>손 근력</td><td>표준 grip·tip pinch 각 3회 평균</td><td>T0,T1,T2</td></tr>
+<tr><td>기능·ADL</td><td>PEDI-CAT Daily Activities 또는 확정 보호자보고도구</td><td>T0,T1,T2</td></tr>
+<tr><td>순응도</td><td>완료율, active time, 유효반복, 중단, 도움량</td><td>연속</td></tr>
+<tr><td>사용성</td><td>만족도, 재사용 의향, 부담, 기술문제</td><td>T1,T2</td></tr>
+<tr><td>안전성</td><td>통증, 피로, 좌절, 근골격 불편, AE/SAE</td><td>전 기간</td></tr>
+</tbody></table><h3>8.3 평가 표준화</h3>
+<p>수행검사는 검증된 대면 절차로 시행한다. 평가자는 공통 SOP 교육·인증을 완료하고 표본영상 이중채점·기관간 신뢰도와 정기 drift를 점검한다.</p>
+</section>
+
+
+<section id="sample"><h2>9. 표본수 산출</h2>
+<p>현재 한미 참여기관의 잠정 모집가능 인원은 280–300명 이상이다. 최종 표본은 BBT의 임상적으로 의미 있는 군간 차이, SPACE 1 분산, 능동대조 대비 보수적 효과크기, 국가·기관효과 및 탈락률로 산출한다.</p>
+<ul><li>양측 α=0.05, power≥80%; 90% 민감도분석</li><li>탈락률 15%, 20%, 30% 시나리오</li><li>국가·기관 효과와 층화변수 반영</li><li>필요 시 능동대조 feasibility pilot로 분산·군간 차이 재추정</li></ul><p class="note">280–300명 등록과 20% 탈락을 가정하면 약 224–240명이 T1을 완료한다. 최종 등록목표는 검정력 분석과 기관별 확약 수를 기준으로 확정한다.</p>
+</section>
+
+
+<section id="statistics"><h2>10. 통계분석</h2>
+<h3>10.1 분석집단</h3>
+<ul><li>ITT: 무작위배정된 모든 대상자를 배정군에 따라 분석</li><li>PP: 주요 위반이 없고 최소 순응도 기준을 충족</li><li>Safety set: 연구중재를 1회 이상 시작</li></ul><h3>10.2 주분석</h3>
+<p>T1 BBT를 종속변수로 하고 군, baseline BBT, 기관, 진단, 연령 및 층화변수를 포함한 ANCOVA를 기본으로 한다. T0·T1·T2 반복측정을 포함하면 대상자 random intercept의 MMRM을 적용한다. 조정 평균차, 95% CI, 양측 p값을 보고한다.</p>
+<h3>10.3 결측·민감도</h3>
+<p>결측 패턴·사유를 군별 기술한다. MMRM 최대우도 또는 다중대치를 사용하고 complete-case·PP를 민감도분석으로 제시한다. LOCF는 주 방법으로 사용하지 않는다.</p>
+<h3>10.4 이차·탐색</h3>
+<p>다중성은 SAP에서 사전 정의한다. 진단×치료, 기관×치료, 기저기능×치료는 탐색분석이며 하위군 내 유의성만으로 확정하지 않는다.</p>
+</section>
+
+
+<section id="safety"><h2>11. 안전성, 중도탈락 및 연구중단</h2>
+<h3>11.1 예상 위험</h3>
+<p>반복 손동작의 일시적 피로·통증·불편, 좌절·행동적 distress, 화면피로 및 기기사용 중 경미한 사고 가능성이 있다. 증상 발생 시 즉시 일시중지하도록 교육한다.</p>
+<h3>11.2 AE 보고</h3>
+<p>발생일, 중증도, 관련성, 조치·결과를 기록한다. SAE 또는 예상하지 못한 중대한 문제는 기관 SOP와 IRB 기한에 따라 보고하고, 월 1회 이상 등록·편차·AE를 중앙 검토한다.</p>
+<h3>11.3 개별 중단기준</h3>
+<ul><li>보호자·아동의 철회</li><li>지속적 통증·피로·distress 또는 안전상 중단 판단</li><li>금지된 집중치료·수술 등 결과에 중대한 사건</li><li>반복적 미준수 또는 추적 불가능</li></ul><h3>11.4 철회 후 자료</h3>
+<p>철회 후 추가자료는 수집하지 않는다. 기존 자료의 사용·폐기는 동의서와 법령·기관 IRB 정책에 따른다.</p>
+</section>
+
+
+<section id="data"><h2>12. 자료관리 및 품질관리</h2>
+<p><span class="role-tag">플랫폼·보안: 잼잼테라퓨틱스</span><span class="role-tag">원자료: 각 기관</span><span class="role-tag">DB lock: 중앙 데이터책임자</span></p>
+
+<h3>12.1 수집·보안</h3>
+<p>공통 CRF·데이터사전과 사이트 접두어 비식별 번호를 사용한다. 직접식별정보와 연구자료를 분리한다. 전자자료는 역할기반 접근, 암호화, 변경이력이 적용된 승인 시스템에 저장한다.</p>
+<h3>12.2 앱 원자료</h3>
+<p>앱·기기·OS 버전, 세션시각, active time, 동작·난이도·보상, 오류, 업로드상태 및 결측사유를 저장한다. 앱 버전을 동결하고 긴급 보안패치는 변경관리한다.</p>
+<h3>12.3 품질관리</h3>
+<ul><li>등록 전 공통 프로토콜·CRF·평가 SOP 교육</li><li>평가자 인증, 표본영상 이중채점 및 재보정</li><li>범위·논리·시점·중복·결측 자동검증</li><li>월별 모집·동의·적격성·편차·AE·완전성 검토</li><li>DB lock 전 query 해결과 SAP 확정</li></ul><h3>12.4 보관·폐기</h3>
+<p>관련 법령과 기관 규정에 따라 보관 후 복구 불가능하게 파기한다. 공통 보관기간과 원자료 소유·접근·공유 책임은 MOU·DMP에서 확정한다.</p>
+</section>
+
+
+<section id="standardization"><h2>13. 다기관 연구 표준화</h2>
+<p>모든 기관은 동일한 master protocol, SOP, 평가도구 판본, eCRF, 데이터사전 및 변경관리 절차를 사용한다. 기관별 관행은 대상자 안전 또는 기관 IRB가 요구하는 범위에서만 부속서로 관리하며, 일차 평가 및 중재 핵심절차는 임의 변경하지 않는다. <span class="role-tag">중앙: 세브란스·잼잼테라퓨틱스</span></p>
+<h3>13.1 등록 전 site activation 기준</h3>
+<table><thead><tr><th>영역</th><th>활성화 요건</th><th>증빙</th></tr>
+</thead><tbody><tr><td>규제·계약</td><td>기관 IRB 승인, 연구자 서약, 역할·자료이전·안전성 보고 책임 확정</td><td>승인서, 위임기록, MOU/DTA</td></tr>
+<tr><td>연구자 교육</td><td>protocol, GCP, 동의·Assent, AE/SAE, 편차, 눈가림 교육 100% 이수</td><td>교육기록·서명</td></tr>
+<tr><td>평가자 인증</td><td>BBT·Manual Dexterity 공통 영상교육, 모의평가 및 중앙 판정 합격</td><td>인증번호·유효기간</td></tr>
+<tr><td>중재 표준화</td><td>동일 앱 build, 기기설정, 온보딩, 보호자 스크립트 및 장애대응 확인</td><td>설치점검표·버전목록</td></tr>
+<tr><td>데이터 시스템</td><td>eCRF 계정·권한, test case, audit trail, query 및 백업 복구 확인</td><td>UAT 결과·접근기록</td></tr>
+<tr><td>모의 운영</td><td>동의→평가→배정→기기교육→데이터전송 dry run 완료</td><td>SIV 체크리스트</td></tr>
+</tbody></table><h3>13.2 평가자 간 일치도 및 drift 관리</h3>
+<ul><li>중앙 매뉴얼은 검사환경, 기기 배치, 지시문, 연습, 시작·중단·무효 기준, 우세손 및 CP affected-side 기록법을 고정한다.</li><li>평가자 인증 시 동일 표본영상의 독립채점 일치도를 확인한다. 합격기준과 재시험 규칙은 평가도구 특성에 맞춰 사전 고정한다.</li><li>첫 등록 후 초기 3례와 이후 분기별 표본을 중앙 이중검토한다. 기준 미달 또는 체계적 편향이 확인되면 즉시 재교육하고 인증 전 평가를 영향평가한다.</li><li>평가자 변경, 장비 변경 또는 90일 이상 평가 공백 시 재인증한다. 눈가림 해제 가능성이 있는 정보는 평가자 화면에서 차단한다.</li></ul><h3>13.3 중앙 운영·품질지표</h3>
+<table><thead><tr><th>주기</th><th>중앙 검토지표</th><th>조치</th></tr>
+</thead><tbody><tr><td>실시간/주간</td><td>등록, 적격성 위반, 방문창, 앱 전송, 중재용량, AE/SAE</td><td>자동 경보 및 담당기관 query</td></tr>
+<tr><td>월간</td><td>기관별 모집률, 결측률, 편차율, 평가자 drift, 눈가림 해제, 탈락</td><td>운영회의·CAPA 지정</td></tr>
+<tr><td>분기</td><td>risk-based monitoring 결과, 시스템·앱 변경, 교육 유효성</td><td>중앙 품질보고서·재교육</td></tr>
+<tr><td>DB lock 전</td><td>query 종결, 코딩·파생변수 검증, 중대한 편차 분류, SAP 확정</td><td>기관 PI 및 데이터책임자 서명</td></tr>
+</tbody></table><h3>13.4 문서·변경관리</h3>
+<p>프로토콜, SOP, CRF, 통계분석계획, 앱 및 평가자료에는 문서번호·버전·시행일을 부여한다. 변경요청은 영향평가, 승인권자, IRB 보고 필요성, 교육 및 배포일을 기록한다. 긴급 안전조치를 제외하고 승인 전 변경본을 시행하지 않는다.</p>
+<p class="source-list"><strong>공식 근거:</strong> <a href="https://www.mfds.go.kr/brd/m_1060/view.do?Data_stts_gubun=C1004&amp;company_cd=&amp;company_nm=&amp;itm_seq_1=0&amp;itm_seq_2=0&amp;multi_itm_seq=0&amp;page=1&amp;seq=15853&amp;srchFr=&amp;srchTo=&amp;srchTp=0&amp;srchWord=%EB%94%94%EC%A7%80%ED%84%B8" target="_blank">식약처 디지털의료기기 임상시험·실시기관 SOP 가이드라인(2026-04-30)</a>; <a href="https://www.law.go.kr/LSW/lumLsLinkPop.do?chrClsCd=010202&amp;lspttninfSeq=151450" target="_blank">국가법령정보센터 현행 GCP(2026-03-05)</a>; <a href="https://khub.konect.or.kr/operational/ecrf" target="_blank">KoNECT MyTrial eCRF</a>; <a href="https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS217&amp;mCode=G010030020&amp;nttId=9901" target="_blank">보건의료데이터 활용 가이드라인</a>.</p>
+<p class="note"><strong>근거 구분:</strong> 공통 계획서·SOP, 역할·교육, 접근통제, 모니터링, 이상사례 및 CAPA는 공식 근거에 따른다. 평가자 ICC, 영상 QC 비율, 24시간 내부 SAE 보고와 중앙 경보치는 연구팀 자체 운영기준으로 IRB 제출 전 확정한다.</p>
+</section>
+
+
+<section id="governance"><h2>14. 컨소시엄 역할 및 책임</h2>
+<p>아래는 2026-08-21 다기관연구 컨소시엄 제안서의 R&amp;R을 현재 연구설계에 맞게 재배치한 잠정안이다. 공식 역할은 기관별 연구책임자 확인 후 MOU, 위임기록 및 DMP에서 확정한다.</p>
+<table class="rnr-table"><thead><tr><th>기관</th><th>핵심 책임</th><th>세부 수행</th></tr>
+</thead><tbody><tr><td>잼잼테라퓨틱스</td><td>과제·제품·플랫폼 총괄</td><td>과제 행정과 계약, 앱 및 능동대조군 버전관리, 전 기관 기기 공급·유지보수, 데이터 플랫폼·보안, 중앙 PM, 진행·결과보고서 작성</td></tr>
+<tr><td>세브란스병원</td><td>총괄 임상·방법론 조정</td><td>master protocol·공통 임상 SOP 조정, 등록 및 임상평가, 기관 PI 협의, 평가자 인증·drift 검토, 임상 결과 해석 <span class="role-tag">총괄 PI 제안</span></td></tr>
+<tr><td>충남대학교병원</td><td>충청권 등록·평가</td><td>CP 중심 대상자 발굴 및 CP·ASD 적격성 확인, 동의·평가·안전성 추적, 기관 원자료·eCRF 품질관리</td></tr>
+<tr><td>계명대학교 동산병원</td><td>ASD 중심 등록·평가</td><td>정신건강의학과 기반 ASD 모집·진단 확인, CP 연계 모집, 동의·평가·안전성 추적, 기관 원자료·eCRF 품질관리</td></tr>
+<tr><td>국제성모병원</td><td>추가 등록 사이트</td><td>참여 확정 시 CP·ASD 모집, 공통 평가·중재·자료·안전성 SOP 수행 <span class="pending">논의중</span></td></tr>
+<tr><td>University of Utah</td><td>미국 참여·모집기관</td><td>IDD 아동 30명 모집, 미국 IRB 및 동의·Assent, 공통 평가·중재·안전성·자료 SOP 수행, SPACE 1 수행경험을 활용한 가정중재 운영</td></tr>
+<tr><td>University of Delaware</td><td>미국 참여·모집기관</td><td>IDD 아동 30명 모집, 미국 IRB 및 동의·Assent, 공통 평가·중재·안전성·자료 SOP 수행, 평가자 신뢰도와 측정 표준화 참여</td></tr>
+</tbody></table><h3>14.1 의사결정 및 보고체계</h3>
+<table><thead><tr><th>사안</th><th>책임</th><th>협의·승인</th></tr>
+</thead><tbody><tr><td>대상자 안전·의학적 판단</td><td>각 기관 PI</td><td>필요 시 총괄 PI·기관 IRB</td></tr>
+<tr><td>protocol·SOP 변경</td><td>총괄 PI·중앙 PM</td><td>기관 PI 전원 및 해당 IRB</td></tr>
+<tr><td>앱·기기·플랫폼 변경</td><td>잼잼테라퓨틱스</td><td>임상 영향평가 후 총괄 PI 승인</td></tr>
+<tr><td>데이터 query·DB lock</td><td>중앙 데이터책임자</td><td>기관 데이터담당·PI 확인</td></tr>
+<tr><td>통계분석·발표·논문</td><td>통계책임자·논문위원회</td><td>사전 확정 SAP·authorship 원칙</td></tr>
+</tbody></table></section>
+
+
+<section id="ethics"><h2>15. 윤리적 고려</h2>
+<p>취약한 연구대상자인 아동과 신경발달장애인을 포함하므로 최소위험 원칙, 보호자 서면동의, 발달수준에 적합한 Assent 및 지속적 참여의사 확인을 적용한다. 거부·철회는 기존 진료에 영향을 주지 않는다.</p>
+<ul><li>각 기관 IRB 승인 후 모집 시작</li><li>첫 등록 전 CRIS 또는 ClinicalTrials.gov 사전등록</li><li>무작위배정, 대조군, 위험·이익, 개인정보, 보상·철회권 명시</li><li>연구자·회사·연구비 제공자의 이해상충 공개</li><li>종료 후 기기·서비스 중단과 후속지원 안내</li></ul></section>
+
+
+<section id="pending"><h2>16. IRB 제출 전 확정이 필요한 항목</h2><div class="pending-items">
+<div class="pending-item"><h3>16.1 Manual Dexterity 검사도구·판본·규준·평가자 자격</h3><p class="pending-state">상태: 미확정</p></div>
+<div class="pending-item"><h3>16.2 BBT 주분석 손 정의·양손 합성규칙·임상적 차이</h3><p class="pending-state">상태: 미확정</p></div>
+<div class="pending-item"><h3>16.3 효과크기·국가·기관효과 기반 최종 등록목표</h3><p class="pending-state">상태: 미확정</p></div>
+<div class="pending-item"><h3>16.4 능동대조 프로토타입·손동작 상한·기대도 동등성</h3><p class="pending-state">상태: 개발검토</p></div>
+<div class="pending-item"><h3>16.5 국제성모 참여·PI·평가자·모집목표</h3><p class="pending-state">상태: 논의중</p></div>
+<div class="pending-item"><h3>16.6 기관별 PI·조정자·평가자·데이터담당 RACI</h3><p class="pending-state">상태: 확약필요</p></div>
+<div class="pending-item"><h3>16.7 이차 평가 최소세트·EEG 하위연구 여부</h3><p class="pending-state">상태: 미확정</p></div>
+<div class="pending-item"><h3>16.8 방문별 예상 소요시간</h3><p>확정 평가세트 dry-run 후 T0·T1·T2의 평균 및 최대시간을 산출한다.</p><p class="pending-state">상태: 시간확정 필요</p></div>
+</div></section>
+
+<div class="footer">연구자 검토용 초안이며 IRB 승인본이 아니다. 세브란스 및 University of Utah SPACE 1 IRB의 시간순 절차, 동의, 평가, 안전성 및 자료관리 항목을 참고하여 SPACE 2 다기관 RCT 구조에 맞게 작성하였다.</div>
+
+</main></div>
+
+<div class="memo-modal" id="memoModal" role="dialog" aria-modal="true" aria-labelledby="memoTitle"><form class="memo-dialog" id="memoForm"><h3 id="memoTitle">검토 댓글 작성</h3>
+<div id="memoContext" class="note"></div><label for="memoInstitution">소속</label><select id="memoInstitution" required><option value="">선택</option>
+<option>잼잼-김정은</option>
+<option>세브란스</option>
+<option>충남대</option>
+<option>계명대</option>
+<option>국제성모</option>
+<option>유타대</option>
+<option>델러웨어대</option>
+</select><label for="memoDisplayName">이름</label><input id="memoDisplayName" autocomplete="name" required placeholder="예: 홍길동 교수"><label for="memoText">댓글</label><textarea id="memoText" required></textarea><div class="comment-error" id="memoError"></div><p class="sync-note">로그인한 검토자의 댓글은 모든 참여기관 검토자에게 표시됩니다. 답글·수정·삭제 이력은 작성자 계정에 연결됩니다.</p><div class="dialog-actions"><button type="button" id="memoCancel">취소</button><button type="submit" class="primary">댓글 저장</button></div></form></div>
+<div class="memo-modal" id="authModal" role="dialog" aria-modal="true" aria-labelledby="authTitle"><form class="memo-dialog" id="authForm"><h3 id="authTitle">검토자 로그인</h3><p class="note">초대받은 이메일을 입력하면 일회용 로그인 링크를 보냅니다. GitHub 계정은 필요하지 않습니다.</p><label for="authEmail">이메일</label><input id="authEmail" type="email" autocomplete="email" required><div class="comment-error" id="authError"></div><div class="dialog-actions"><button type="button" id="authCancel">취소</button><button type="submit" class="primary">로그인 링크 받기</button></div></form></div>
+<script src="./supabase-config.js"></script>
+<script>
+const state={lang:'ko',editId:null,sectionId:null,quote:'',anchor:null,pendingAnchor:null,pendingQuote:''};
+const institutionOptions=['잼잼-김정은','세브란스','충남대','계명대','국제성모','유타대','델러웨어대'];
+const navKo=['1. 연구개요','2. 연구배경·목적','3. 연구설계','4. 연구대상자','5. 모집·동의·배정','6. 중재·대조군','7. 연구절차·일정','8. 평가변수','9. 표본수','10. 통계분석','11. 안전성·중도탈락','12. 자료관리','13. 다기관 표준화','14. 역할·책임','15. 윤리','16. 확정 전 항목'];
+const navEn=['1. Synopsis','2. Background & objectives','3. Study design','4. Participants','5. Recruitment & allocation','6. Interventions','7. Procedures & schedule','8. Outcomes','9. Sample size','10. Statistical analysis','11. Safety & withdrawal','12. Data management','13. Multisite standardization','14. Roles & responsibilities','15. Ethics','16. Items to finalize'];
+const main=document.querySelector('main');
+const koreanMain=main.innerHTML;
+const englishMain=`<header class="doc-head"><h1>Efficacy and Safety of GemGem400 for Improving Manual Dexterity in Children With Neurodevelopmental Disorders: An Assessor-Blinded, Multisite, Randomized Active-Controlled Trial</h1><div class="meta"><div class="k">Phase</div><div>SPACE 2 confirmatory efficacy study</div><div class="k">Design</div><div>Multisite, parallel-group, 1:1 randomization, low-motor-load active digital control, blinded outcome assessors and primary statistician</div><div class="k">Per-participant duration</div><div>Approximately 24 weeks: 12-week intervention and 12-week follow-up</div><div class="k">Status</div><div>Draft for investigator and institutional review v0.2 · 25 Aug 2026</div></div></header>
+<section id="summary"><h2>1. Study synopsis</h2><table><tbody><tr><th>Objective</th><td>To determine whether a 12-week home-based GemGem400 intervention improves manual dexterity compared with a low-motor-load active digital control.</td></tr>
+<tr><th>Population</th><td>Children aged 4–7 years with a neurodevelopmental disorder, including CP or ASD, and objectively confirmed fine-motor/manual-dexterity impairment.</td></tr>
+<tr><th>Key eligibility</th><td>Manual Dexterity ≤16th percentile or age-normed BBT ≤−1 SD.</td></tr>
+<tr><th>Planned enrollment</th><td>At least 280–300 participants: 220–240+ across Korean sites plus 30 at the University of Utah and 30 at the University of Delaware; final target by power analysis.</td></tr>
+<tr><th>Experimental arm</th><td>GemGem400 + treatment as usual (TAU), 5 days/week for 12 weeks, target 400 valid hand movements/day.</td></tr>
+<tr><th>Control arm</th><td>Low-motor-load active digital control + TAU, matched for device, visual shell, narrative, time, reward and support.</td></tr>
+<tr><th>Primary endpoint</th><td>Between-group difference in change from baseline to Week 12 in the Box and Block Test (BBT).</td></tr>
+<tr><th>Assessments</th><td>T0 baseline, T1 end of intervention (Weeks 12–13), and T2 follow-up (Weeks 23–24).</td></tr>
+</tbody></table></section>
+<section id="background"><h2>2. Background and objectives</h2><p>Children with neurodevelopmental disorders may experience impaired speed, accuracy and coordination of hand use that limits play, self-care, learning and participation. Task-specific motor learning requires adequate repetitions and immediate feedback, but access to the required dose varies by workforce, geography, cost and home environment.</p><p>GemGem400 is a tablet-based home digital intervention designed to elicit repeated active hand movements. SPACE 1 studies at Severance and the University of Utah supported feasibility and showed a direction of improvement in BBT; however, small heterogeneous single-arm samples do not establish causal efficacy.</p><h3>2.1 Primary objective</h3>
+<p>To test whether GemGem400 produces greater improvement in BBT at 12 weeks than the active digital control.</p><h3>2.2 Secondary and exploratory objectives</h3>
+<ul><li>Evaluate fine-motor performance, grip/pinch strength, functional hand use, daily activities, adherence, usability, caregiver burden and safety.</li><li>Evaluate maintenance of benefit 12 weeks after intervention.</li><li>Explore heterogeneity by diagnosis, baseline function, age and delivered dose. EEG will be an optional substudy only after approval of a separate hypothesis, sample, SOP and budget.</li></ul></section>
+<section id="design"><h2>3. Study design</h2><p>Prospective, multisite, parallel-group, 1:1 randomized active-controlled trial with blinded clinical assessors and primary statistician.</p><div class="schema"><div class="box">Screening<br>Consent/assent</div><div class="arrow">→</div><div class="box">T0 baseline<br>Eligibility confirmed</div><div class="arrow">→</div><div class="box">Site × baseline function<br>stratified 1:1 allocation</div><div class="arrow">→</div><div class="box">12-week intervention<br>12-week follow-up</div></div><h3>3.1 Provisional site enrollment targets</h3>
+<table><thead><tr><th>Site</th><th>Target</th><th>Status</th></tr>
+</thead><tbody><tr><td>Severance Hospital</td><td>90</td><td>Working estimate</td></tr>
+<tr><td>Chungnam National University Hospital</td><td>40+</td><td>Working estimate</td></tr>
+<tr><td>Keimyung University Dongsan Hospital</td><td>60+</td><td>Working estimate</td></tr>
+<tr><td>International St. Mary’s Hospital</td><td>30–50</td><td>Under discussion</td></tr>
+<tr><td>University of Utah</td><td>30</td><td>Participating</td></tr>
+<tr><td>University of Delaware</td><td>30</td><td>Participating</td></tr>
+<tr><th>Total</th><th>280–300+</th><th>Final after power analysis</th></tr>
+</tbody></table><h3>3.2 Provisional diagnostic composition</h3>
+<table><thead><tr><th>Site</th><th>CP</th><th>ASD</th><th>Note</th></tr>
+</thead><tbody><tr><td>Severance</td><td>50</td><td>40</td><td>Rehabilitation–psychiatry pathway</td></tr>
+<tr><td>Chungnam</td><td>30</td><td>10+</td><td>Rehabilitation-centered</td></tr>
+<tr><td>Keimyung Dongsan</td><td>10+</td><td>50</td><td>Psychiatry-centered</td></tr>
+<tr><td>International St. Mary’s</td><td>TBD</td><td>TBD</td><td>Under discussion</td></tr>
+<tr><td>University of Utah</td><td>TBD</td><td>TBD</td><td>30 participants with IDD</td></tr>
+<tr><td>University of Delaware</td><td>TBD</td><td>TBD</td><td>30 participants with IDD</td></tr>
+</tbody></table><h3 class="arm-divider">3.3 Randomized arms</h3>
+<div class="arms"><div class="arm"><strong>Experimental</strong><p>GemGem400 + TAU; 5 days/week for 12 weeks; target 400 valid movements/day</p></div><div class="arm control"><strong>Active control</strong><p>Low-motor-load digital control + TAU; matched schedule, exposure and support</p></div></div></section>
+<section id="participants"><h2>4. Participants</h2><h3>4.1 Inclusion criteria</h3>
+<ol><li>Age 4–7 years at enrollment.</li><li>CP, ASD or another neurodevelopmental disorder confirmed by medical record or qualified clinician.</li><li>Manual Dexterity ≤16th percentile or age-normed BBT ≤−1 SD.</li><li>Able to safely perform active hand movements with caregiver support and follow simple demonstrated instructions.</li><li>Home environment permits intervention 5 days/week.</li><li>Written parental/legal guardian consent and developmentally appropriate child assent.</li></ol><h3>4.2 Exclusion criteria</h3>
+<ol><li>Uncontrolled seizures or unstable condition limiting hand movement.</li><li>Severe visual or hearing impairment that precludes assessment/intervention.</li><li>Behavioral problems that prevent safe standardized procedures despite support.</li><li>Recent surgery, botulinum toxin, or intensive upper-limb therapy within the prespecified window.</li><li>Planned initiation of intensive upper-limb therapy during the study.</li><li>Investigator judgment that participation compromises safety or data validity.</li></ol><h3>4.3 Diagnostic classification</h3>
+<p>Diagnosis alone is not sufficient for entry; all participants must meet the objective hand-function criterion. The primary analysis includes the pooled IDD population. Diagnostic groups are prespecified exploratory subgroups.</p></section>
+<section id="allocation"><h2>5. Recruitment, consent and allocation</h2><p><span class="role-tag">Site PI and coordinator</span><span class="role-tag">Central allocation: independent statistician</span></p><h3>5.1 Recruitment</h3>
+<p>Potential participants will be identified through outpatient care, clinical centers, approved referrals and IRB-approved recruitment materials. Pre-screening of medical records will use the minimum necessary information.</p><h3>5.2 Consent and assent</h3>
+<p>Trained staff will explain objectives, procedures, randomization, risks and benefits, privacy and withdrawal rights. Caregivers receive adequate time for questions. Child-facing explanations use developmentally appropriate language or pictures, and persistent refusal will be respected.</p><h3>5.3 Allocation concealment</h3>
+<p>After T0 and eligibility confirmation, a central electronic system will assign participants 1:1 using a variable-block schedule generated by an independent statistician, stratified by site and baseline hand function. Diagnosis is a prespecified subgroup, not a default stratum, to avoid fragmentation.</p><h3>5.4 Masking</h3>
+<p>Performance assessors and the primary statistician are masked. Accidental unmasking is documented with date, cause and affected procedures.</p></section>
+<section id="intervention"><h2>6. Interventions</h2><p><span class="role-tag">Product/device/logs: GemGem Therapeutics</span><span class="role-tag">Clinical prescription/safety: site PI</span></p><h3>6.1 GemGem400</h3>
+<p>Participants continue TAU and use GemGem400 at home 5 days/week for 12 weeks, targeting 400 prespecified valid hand movements per day. Tasks, valid-repeat rules, progression, caregiver support and automated logs are manualized.</p><h3>6.2 Low-motor-load active digital control</h3>
+<p>The control matches device, shell, characters, narrative, audio, onboarding, target time, reminders, reward frequency, technical support and investigator contact. Therapeutic precision movements are removed and replaced with infrequent large-target taps or passive story choices. Rewards are not contingent on fine-motor speed, accuracy or repetitions.</p><p class="note">This is an active control for screen exposure, expectancy, attention, reward and research participation—not an inert placebo. Precision drag, pinch, rotation, bimanual coordination and BBT-like high-frequency repetitions remain below a prespecified ceiling.</p><h3>6.3 Concomitant treatment and fidelity</h3>
+<p>Consistent with the SPACE 1 Severance IRB, both arms maintain the type, number, frequency and delivery of pre-enrollment physical, occupational and speech therapy throughout the 24-week study. TAU is recorded at T0, T1 and T2. Medically necessary changes are permitted but documented with date, reason and treatment details; new intensive upper-limb therapy is not initiated unless medically necessary. Adherence, active time, staff contact, caregiver assistance and therapeutic-movement exposure are reported by arm.</p></section>
+<section id="schedule"><h2>7. Study procedures and schedule</h2><h3>7.1 Overall milestones</h3>
+<table><thead><tr><th>Milestone</th><th>Target date</th><th>Rule</th></tr>
+</thead><tbody><tr class="milestone"><td>IRB submission at all sites</td><td>By 31 Aug 2026</td><td>Common master protocol and site appendices</td></tr>
+<tr><td>IRB response, contracting, site initiation</td><td>1 Sep–31 Oct 2026</td><td>No enrollment before IRB approval, certification and site activation</td></tr>
+<tr class="milestone"><td>Enrollment opens</td><td>1 Nov 2026</td><td>Rolling enrollment at activated sites</td></tr>
+<tr><td>Rolling enrollment and T0</td><td>1 Nov 2026–31 Jan 2027</td><td>Managed against site targets and the central dashboard</td></tr>
+<tr class="milestone"><td>Last participant enrolled and randomized</td><td>31 Jan 2027</td><td>Required to complete T2 within July</td></tr>
+<tr><td>Last participant completes T1</td><td>By 2 May 2027</td><td>Within 1 week after final intervention session</td></tr>
+<tr class="milestone"><td>Last participant completes T2</td><td>18 Jul 2027; reconciliation through 31 Jul</td><td>Close missing visits and clinical-data collection by month-end</td></tr>
+<tr><td>Data consolidation, cleaning and database lock</td><td>1–31 Aug 2027</td><td>Resolve queries and verify deviations, safety and app logs</td></tr>
+<tr><td>Statistical analysis and report drafting</td><td>1–30 Sep 2027</td><td>SAP-based analysis, tables, figures, results and discussion</td></tr>
+<tr class="milestone"><td>Consortium review and final submission</td><td>1–31 Oct 2027</td><td>Site review, revision, signatures and submission</td></tr>
+</tbody></table><h3>7.2 Participant schedule</h3>
+<p>Consistent with the SPACE 1 Severance IRB, T0 occurs within 2 weeks after consent and screening, T1 within 1 week after the final session of the 12-week intervention, and T2 at Weeks 23–24 from the final training reference schedule.</p>
+<table><thead><tr><th>Period</th><th>Relative week</th><th>Earliest enrollee</th><th>Latest enrollee</th><th>Core procedures</th></tr>
+</thead><tbody><tr><td>Screening</td><td>−2 to 0</td><td>19–31 Oct 2026</td><td>18–30 Jan 2027</td><td>Consent/assent, eligibility</td></tr>
+<tr><td>T0</td><td>Week 0</td><td>1 Nov 2026</td><td>31 Jan 2027</td><td>Clinical outcomes, randomization, device training</td></tr>
+<tr><td>Intervention</td><td>Weeks 1–11</td><td>2 Nov 2026–17 Jan 2027</td><td>1 Feb–18 Apr 2027</td><td>Experimental/control, logs, adherence and safety</td></tr>
+<tr><td>T1</td><td>Weeks 12–13</td><td>18–31 Jan 2027</td><td>19 Apr–2 May 2027</td><td>Masked clinical outcomes and safety</td></tr>
+<tr><td>Follow-up</td><td>Weeks 14–22</td><td>1 Feb–4 Apr 2027</td><td>3 May–4 Jul 2027</td><td>No study intervention; TAU and safety tracking</td></tr>
+<tr><td>T2</td><td>Weeks 23–24</td><td>5–18 Apr 2027</td><td>5–18 Jul 2027</td><td>Durability and final safety</td></tr>
+</tbody></table><h3>7.3 Compensation and visit duration</h3>
+<p>Korean sites provide total compensation equivalent to KRW 50,000 per participant, consistent with the SPACE 1 Severance IRB. US sites apply the same burden-compensation principle, with the local amount and payment method approved by each US IRB. Payment timing and prorating after withdrawal are stated in each site’s consent form.</p><p class="note">The SPACE 1 Severance IRB did not quantify visit duration. Mean and maximum expected durations for T0, T1 and T2 will therefore be determined through a dry run of the finalized minimum assessment set and stated in the IRB consent materials.</p></section>
+<section id="outcomes"><h2>8. Outcome measures</h2><h3>8.1 Primary outcome</h3>
+<p>Between-group difference in change from baseline to T1 BBT. Each hand is tested for 60 seconds. Affected-side and dominance fields are recorded separately. The primary-hand or bilateral composite rule will be finalized before the SAP is signed.</p><h3>8.2 Secondary, operational and safety outcomes</h3>
+<table><thead><tr><th>Domain</th><th>Candidate measure</th><th>Time point</th></tr>
+</thead><tbody><tr><td>Manual dexterity</td><td>Final BOT/MABC-family measure</td><td>T0, T1, T2</td></tr>
+<tr><td>Strength</td><td>Grip and tip pinch, mean of 3 trials</td><td>T0, T1, T2</td></tr>
+<tr><td>Function/ADL</td><td>PEDI-CAT Daily Activities or final caregiver measure</td><td>T0, T1, T2</td></tr>
+<tr><td>Adherence</td><td>Completion, active time, valid repeats, stops, assistance</td><td>Continuous</td></tr>
+<tr><td>Safety</td><td>Pain, fatigue, frustration, discomfort, AE/SAE</td><td>Throughout</td></tr>
+</tbody></table></section>
+<section id="sample"><h2>9. Sample size</h2><p>Current Korea–US site capacity is at least 280–300 participants. Final enrollment will be based on the clinically meaningful BBT difference, SPACE 1 variance, conservative effect versus active control, country/site effects and attrition. With 20% attrition, 280–300 randomized participants would yield approximately 224–240 T1 completers.</p><ul><li>Two-sided α=.05; power ≥80%, with 90% sensitivity scenario.</li><li>Attrition scenarios of 15%, 20% and 30%.</li><li>Prespecified country, site effects and stratification factors.</li><li>Variance re-estimation from an active-control feasibility phase if required.</li></ul></section>
+<section id="statistics"><h2>10. Statistical analysis</h2><h3>10.1 Analysis populations</h3>
+<ul><li>ITT: all randomized participants analyzed as assigned.</li><li>PP: no major violation and minimum adherence met.</li><li>Safety: all participants starting at least one session.</li></ul><h3>10.2 Primary analysis</h3>
+<p>ANCOVA will model T1 BBT with treatment, baseline BBT, site, diagnosis, age and prespecified covariates. An MMRM with participant random intercept will be used when jointly modeling T0, T1 and T2. Adjusted mean differences, 95% CIs and two-sided p values will be reported.</p><h3>10.3 Missing data and sensitivity analyses</h3>
+<p>Missingness will be described by arm. Maximum-likelihood MMRM or multiple imputation will be primary approaches, with complete-case and PP analyses as sensitivity checks. LOCF will not be primary.</p></section>
+<section id="safety"><h2>11. Safety, withdrawal and study stopping</h2><p><span class="role-tag">Medical decision: site PI</span><span class="role-tag">Central review: safety physician/committee</span></p><h3>11.1 Risks and reporting</h3>
+<p>Potential risks include transient fatigue, pain, discomfort, frustration or behavioral distress, visual fatigue and minor device-use accidents. Events are recorded with onset, severity, relatedness, action and outcome. SAE and major device/software problems follow the stricter applicable IRB and institutional timeline; a 24-hour central initial report is a proposed internal standard.</p><h3>11.2 Individual discontinuation</h3>
+<ul><li>Caregiver or child withdrawal.</li><li>Persistent pain, fatigue or distress, or investigator safety judgment.</li><li>Prohibited intensive therapy, surgery or other major confounding event.</li><li>Repeated nonadherence or loss to follow-up.</li></ul></section>
+<section id="data"><h2>12. Data management and quality control</h2><p><span class="role-tag">Platform/security: GemGem Therapeutics</span><span class="role-tag">Source data: each site</span><span class="role-tag">Database lock: central data lead</span></p><p>A common CRF and bilingual data dictionary will define variable labels, type, unit, permitted values, missing codes, visit, source, derivation, edit check, authorization and analytic role. Direct identifiers and study data are separated. The validated EDC applies role-based access, electronic signatures, encryption, audit trails, automated checks, query management and controlled data freeze/lock.</p><p>App source data include build/OS version, device ID, session times, active time, movement/task, valid and invalid repeats, difficulty, reward, errors, upload status and missing-data reason. Builds are locked; necessary updates undergo impact assessment and change control.</p></section>
+<section id="standardization"><h2>13. Multisite standardization</h2><p>All sites use one master protocol, Manual of Procedures, common SOP set, identical outcome-measure editions, eCRF, data dictionary and controlled document versions. Site appendices are limited to IRB or local administrative requirements and cannot alter critical intervention or primary-outcome procedures.</p><h3>13.1 Site activation</h3>
+<table><thead><tr><th>Domain</th><th>Activation requirement</th><th>Evidence</th></tr>
+</thead><tbody><tr><td>Regulatory</td><td>IRB approval, contracts, delegation and safety/data responsibilities</td><td>Approval, delegation log, MOU/DTA</td></tr>
+<tr><td>Training</td><td>100% completion of protocol, GCP, consent, safety, deviation and masking modules</td><td>Signed training log</td></tr>
+<tr><td>Rater certification</td><td>Common BBT/manual-dexterity training, mock assessment and central approval</td><td>Rater ID and validity</td></tr>
+<tr><td>Intervention</td><td>Identical app build, device configuration, onboarding and support scripts</td><td>Installation checklist</td></tr>
+<tr><td>EDC</td><td>Permissions, UAT cases, audit trail, query and backup/restore tested</td><td>UAT and access log</td></tr>
+<tr><td>Dry run</td><td>Consent→assessment→allocation→training→transfer workflow completed</td><td>SIV checklist</td></tr>
+</tbody></table><h3>13.2 Rater reliability and drift</h3>
+<ul><li>A central manual fixes environment, equipment placement, instructions, practice, start/stop/invalid rules, dominance and CP affected-side recording.</li><li>Raters complete common-video scoring and mock testing before activation.</li><li>The first 3 participants per rater and a prespecified ongoing sample undergo central QC. Recurrent discrepancy triggers impact assessment, retraining and recertification.</li><li>Specific ICC, video-QC proportion and recertification thresholds are study operating criteria—not statutory thresholds—and require final investigator/statistical approval.</li></ul><h3>13.3 Central oversight</h3>
+<p>Real-time/weekly reviews cover eligibility, windows, app transmission, exposure and safety; monthly reviews cover enrollment, missingness, deviations, rater drift, unmasking and dropout; unresolved findings require root-cause analysis and CAPA. Protocols, SOPs, CRFs, SAPs, apps and assessment materials carry document ID, version, effective date and approver.</p><p class="source-list"><strong>Official basis:</strong> MFDS Digital Medical Device Clinical Trial and Site SOP Guidelines (30 Apr 2026); current Korean GCP; KoNECT MyTrial eCRF; Korean Health Data Utilization Guideline.</p></section>
+<section id="governance"><h2>14. Consortium roles and responsibilities</h2><p>This provisional R&amp;R adapts the 21 Aug 2026 consortium proposal to the current design. Formal assignments require PI confirmation and execution through the MOU, delegation log and DMP.</p><table class="rnr-table"><thead><tr><th>Organization</th><th>Core accountability</th><th>Activities</th></tr>
+</thead><tbody><tr><td>GemGem Therapeutics</td><td>Program, product and platform lead</td><td>Administration/contracts, app/control versioning, devices and support, platform/security, central PM and reporting</td></tr>
+<tr><td>Severance Hospital</td><td>Coordinating clinical/methodological site</td><td>Master protocol and clinical SOP coordination, enrollment/assessment, PI coordination, rater certification and clinical interpretation</td></tr>
+<tr><td>Chungnam National University Hospital</td><td>Chungcheong enrollment site</td><td>CP-centered recruitment plus eligible ASD, consent, assessment, safety and source/eCRF quality</td></tr>
+<tr><td>Keimyung University Dongsan Hospital</td><td>ASD-centered enrollment site</td><td>ASD recruitment and diagnostic confirmation plus linked CP recruitment, assessment and safety</td></tr>
+<tr><td>International St. Mary’s Hospital</td><td>Additional enrollment site</td><td>Common procedures if participation is confirmed; under discussion</td></tr>
+<tr><td>University of Utah</td><td>US enrollment site</td><td>Enroll 30 children with IDD; obtain US IRB approval and consent/assent; implement common assessment, intervention, safety and data SOPs; apply SPACE 1 home-intervention experience</td></tr>
+<tr><td>University of Delaware</td><td>US enrollment site</td><td>Enroll 30 children with IDD; obtain US IRB approval and consent/assent; implement common assessment, intervention, safety and data SOPs; support rater reliability and measurement standardization</td></tr>
+</tbody></table></section>
+<section id="ethics"><h2>15. Ethical considerations</h2><p>Because participants are children with neurodevelopmental disorders, the study applies minimal-risk principles, written guardian consent, developmentally appropriate assent and ongoing confirmation of willingness. Refusal or withdrawal does not affect clinical care.</p><ul><li>No recruitment before site IRB approval and activation.</li><li>Prospective CRIS or ClinicalTrials.gov registration before first enrollment.</li><li>Consent materials describe randomization, active control, risks/benefits, privacy, compensation and withdrawal.</li><li>Investigator, company and funding conflicts are disclosed.</li></ul></section>
+<section id="pending"><h2>16. Items to finalize before IRB submission</h2><div class="pending-items">
+<div class="pending-item"><h3>16.1 Manual Dexterity instrument, edition, norms and rater qualification</h3><p class="pending-state">Status: Open</p></div>
+<div class="pending-item"><h3>16.2 BBT primary-hand/composite rule and clinically meaningful difference</h3><p class="pending-state">Status: Open</p></div>
+<div class="pending-item"><h3>16.3 Final sample size based on effect, country and site effects</h3><p class="pending-state">Status: Open</p></div>
+<div class="pending-item"><h3>16.4 Active-control prototype, movement ceiling and expectancy equivalence</h3><p class="pending-state">Status: Development review</p></div>
+<div class="pending-item"><h3>16.5 International St. Mary’s participation, PI, raters and target</h3><p class="pending-state">Status: Under discussion</p></div>
+<div class="pending-item"><h3>16.6 Named site PI, coordinator, rater and data-management RACI</h3><p class="pending-state">Status: Commitment needed</p></div>
+<div class="pending-item"><h3>16.7 Secondary minimum assessment set and optional EEG substudy</h3><p class="pending-state">Status: Open</p></div>
+<div class="pending-item"><h3>16.8 Expected duration of each study visit</h3><p>Determine mean and maximum duration for T0, T1 and T2 through a dry run of the finalized assessment set.</p><p class="pending-state">Status: Duration needed</p></div>
+</div></section><div class="footer">Investigator-review draft; not an IRB-approved document. Adapted from SPACE 1 Severance and University of Utah IRB procedures for the proposed SPACE 2 multisite RCT.</div>`;
+function buttons(){return [...document.querySelectorAll('.toc button')]}
+function sections(){return buttons().map(b=>document.getElementById(b.dataset.target)).filter(Boolean)}
+let observer;
+function bindNavigation(){if(observer)observer.disconnect();const bs=buttons(),ss=sections();function active(id){bs.forEach(b=>b.classList.toggle('active',b.dataset.target===id));if(location.hash!==`#${id}`)history.replaceState(null,'',`#${id}`)}bs.forEach(b=>b.onclick=()=>document.getElementById(b.dataset.target)?.scrollIntoView({behavior:'smooth'}));observer=new IntersectionObserver(e=>{const v=e.filter(x=>x.isIntersecting).sort((a,b)=>b.intersectionRatio-a.intersectionRatio)[0];if(v)active(v.target.id)},{rootMargin:'-14% 0px -70% 0px',threshold:[0,.1,.3,.6]});ss.forEach(s=>observer.observe(s))}
+function headingTitle(heading){const clone=heading.cloneNode(true);clone.querySelectorAll('button').forEach(x=>x.remove());return clone.textContent.trim()}
+function installMemoZones(){document.querySelectorAll('main section').forEach(section=>{[...section.querySelectorAll('h2,h3')].filter(h=>/^\d+(?:\.\d+)*[.\s]/.test(h.textContent.trim())).forEach((heading,i)=>{const anchor=`${section.id}:heading:${i}`;heading.dataset.reviewAnchor=anchor;const button=document.createElement('button');button.type='button';button.className='heading-comment-btn';button.textContent=state.lang==='ko'?'댓글쓰기':'Comment';button.onclick=()=>document.dispatchEvent(new CustomEvent('space2:comment-request',{detail:{anchor,sectionId:section.id,quote:headingTitle(heading)}}));heading.appendChild(button);const thread=document.createElement('div');thread.className='heading-comments';thread.dataset.forAnchor=anchor;heading.insertAdjacentElement('afterend',thread)})});document.dispatchEvent(new CustomEvent('space2:anchors-ready',{detail:{lang:state.lang}}))}
+function setLanguage(lang){state.lang=lang;document.documentElement.lang=lang;main.innerHTML=lang==='ko'?koreanMain:englishMain;buttons().forEach((b,i)=>b.textContent=(lang==='ko'?navKo:navEn)[i]);document.querySelectorAll('.lang-btn').forEach(b=>b.classList.toggle('active',b.dataset.lang===lang));bindNavigation();installMemoZones()}
+document.querySelectorAll('.lang-btn').forEach(b=>b.onclick=()=>setLanguage(b.dataset.lang));
+bindNavigation();installMemoZones();const initial=location.hash.slice(1);if(sections().some(s=>s.id===initial))setTimeout(()=>document.getElementById(initial).scrollIntoView(),0);
+</script><script type="module" src="./shared-comments.js"></script></body></html>
