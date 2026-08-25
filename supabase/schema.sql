@@ -45,6 +45,10 @@ for each row execute function public.touch_updated_at();
 alter table public.reviewer_profiles enable row level security;
 alter table public.protocol_comments enable row level security;
 
+grant usage on schema public to authenticated;
+grant select, insert, update on public.reviewer_profiles to authenticated;
+grant select, insert, update, delete on public.protocol_comments to authenticated;
+
 drop policy if exists "authenticated reviewers read profiles" on public.reviewer_profiles;
 create policy "authenticated reviewers read profiles" on public.reviewer_profiles
 for select to authenticated using (true);
