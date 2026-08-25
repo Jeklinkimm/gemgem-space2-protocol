@@ -29,11 +29,20 @@ function refreshAuthUI() {
 
 function openAuth() {
   if (!configured) return alert(t('Supabase 프로젝트 연결 후 사용할 수 있습니다. README의 배포 절차를 확인하세요.','Connect a Supabase project first. See the deployment README.'));
-  $('authError').textContent = '';
+  setAuthState('idle');
   $('authModal').classList.add('open');
   setTimeout(() => $('authEmail').focus(), 0);
 }
-function closeAuth() { $('authModal').classList.remove('open'); $('authForm').reset(); }
+function setAuthState(mode,message='') {
+  const submit=$('authSubmit'),cancel=$('authCancel'),email=$('authEmail'),status=$('authError');
+  status.className='auth-message'+(mode==='success'?' success':mode==='error'?' error':'');
+  status.textContent=message;
+  email.disabled=mode==='sending'||mode==='success';
+  submit.disabled=mode==='sending'||mode==='success';
+  submit.innerHTML=mode==='sending'?`<span class="button-spinner" aria-hidden="true"></span>${t('전송 중…','Sending…')}`:mode==='success'?`✓ ${t('전송 완료','Sent')}`:t('로그인 링크 받기','Send sign-in link');
+  cancel.textContent=mode==='success'?t('닫기','Close'):t('취소','Cancel');
+}
+function closeAuth() { $('authModal').classList.remove('open'); $('authForm').reset(); setAuthState('idle'); }
 function closeMemo() { $('memoModal').classList.remove('open'); $('memoForm').reset(); $('memoError').textContent=''; draft=null; }
 
 async function loadProfile() {
@@ -100,11 +109,11 @@ document.addEventListener('space2:comment-request',e=>openMemo(e.detail));
 document.addEventListener('space2:anchors-ready',renderComments);
 
 $('authForm').onsubmit=async e=>{
-  e.preventDefault(); $('authError').textContent='';
+  e.preventDefault(); setAuthState('sending');
   const email=$('authEmail').value.trim();
   const {error}=await client.auth.signInWithOtp({email,options:{shouldCreateUser:false,emailRedirectTo:location.href.split('#')[0]}});
-  if(error) $('authError').textContent=error.message;
-  else { $('authError').textContent=t('로그인 링크를 이메일로 보냈습니다.','A sign-in link was sent to your email.'); setTimeout(closeAuth,1800); }
+  if(error) setAuthState('error',error.message);
+  else setAuthState('success',t('로그인 링크를 보냈습니다. 이메일에서 링크를 열어 로그인하세요. 이 창은 닫기 버튼으로 종료할 수 있습니다.','Sign-in link sent. Open the link in your email to sign in. You may close this window when ready.'));
 };
 
 $('memoForm').onsubmit=async e=>{
